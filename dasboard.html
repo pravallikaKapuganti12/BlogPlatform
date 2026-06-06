@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Create Blog Post</h2>
+
+<input
+type="text"
+id="title"
+placeholder="Title">
+
+<textarea
+id="content"
+placeholder="Write your blog">
+</textarea>
+
+<button onclick="createPost()">
+Publish
+</button>
+
+<button onclick="logout()">
+Logout
+</button>
+
+<hr>
+
+<div id="posts"></div>
+
+<script src="js/blog.js"></script>
+
+</body>
+</html>
